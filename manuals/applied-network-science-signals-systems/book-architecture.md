@@ -2,6 +2,10 @@
 
 **Author: Paul Skeffington, with assistance from OpenAI.**
 
+## Scope revision
+
+The controlling thematic direction is [air–ground avionics networking](aviation-scope.md). The original architecture below is retained as a historical baseline until chapter mappings are reconciled.
+
 ## Working purpose
 
 Teach readers to reason from observable signals to defensible models of connected systems. The book joins network science, systems thinking, measurement, and software-defined radio (SDR), while making the limits and governance of collection explicit.

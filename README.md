@@ -15,6 +15,9 @@ The first deliverable is a literature matrix and provisional book architecture. 
 
 - [Validation register](manuals/applied-network-science-signals-systems/validation/README.md)
 
+- [Revised aviation scope and chapter spine](manuals/applied-network-science-signals-systems/aviation-scope.md)
+- [Aviation literature register](manuals/applied-network-science-signals-systems/validation/aviation-sources.tsv)
+
 ## Editorial principles
 
 1. Build from primary scholarly works, authoritative standards, and official technical documentation.
