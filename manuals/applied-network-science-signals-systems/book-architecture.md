@@ -1,5 +1,7 @@
 # Applied Network Science: Signals & Systems
 
+**Author: Paul Skeffington, with assistance from OpenAI.**
+
 ## Working purpose
 
 Teach readers to reason from observable signals to defensible models of connected systems. The book joins network science, systems thinking, measurement, and software-defined radio (SDR), while making the limits and governance of collection explicit.

@@ -11,7 +11,7 @@ This is a curated starting matrix, not a systematic review. “Priority A” mea
 | Priority | Source | Contribution to the book | Best use / cautions |
 |---|---|---|---|
 | A | National Research Council. *Network Science*. National Academies Press, 2005. [DOI 10.17226/11516](https://doi.org/10.17226/11516) | Early consensus framing of network science, its interdisciplinary foundations, and research challenges. | Historical foundation and “why a field?” opening. Read as a period document; pair with newer synthesis. |
-| A | Newman, M. E. J. *Networks: An Introduction*, 2nd ed. Oxford University Press, 2018. [Publisher](https://global.oup.com/academic/product/networks-9780198805090) | Broad mathematical treatment: empirical networks, graph theory, measures, algorithms, models, and processes. | Main technical spine. Use selected chapters and distinguish mathematical elegance from empirical warrant. |
+| A | Newman, M. E. J. *Networks*, 2nd ed. Oxford University Press, 2018. [DOI](https://doi.org/10.1093/oso/9780198805090.001.0001) | Broad mathematical treatment: empirical networks, graph theory, measures, algorithms, models, and processes. | Main technical spine. Use selected chapters and distinguish mathematical elegance from empirical warrant. |
 | A | Barabási, A.-L. and Pósfai, M. *Network Science*. Cambridge University Press, 2016. [Open textbook](https://networksciencebook.com/) | Accessible, visual, interdisciplinary introduction with online material. | Core companion text and first pass for readers. Pair with critical sources on sampling and model assumptions. |
 | A | Wasserman, S. and Faust, K. *Social Network Analysis: Methods and Applications*. Cambridge University Press, 1994. [DOI](https://doi.org/10.1017/CBO9780511815478) | Social network analysis concepts, relational data, methods, and applications. | Establish the social-science lineage and formal vocabulary. Older examples require updating, but the intellectual foundation remains valuable. |
 | B | Easley, D. and Kleinberg, J. *Networks, Crowds, and Markets*. Cambridge University Press, 2010. [Open text](https://www.cs.cornell.edu/home/kleinber/networks-book/) | Network formation, strategic behavior, diffusion, and markets. | Useful bridge from structure to behavior and institutions. |
@@ -98,3 +98,7 @@ This is a curated starting matrix, not a systematic review. “Priority A” mea
 - Decide which legal jurisdictions the manual addresses; do not imply that receiving, recording, or redistributing every signal is lawful everywhere.
 - Add primary literature on privacy, surveillance studies, dual use, community harm, and research governance so the critical perspective is not confined to one isolated chapter.
 - Confirm edition, access, and current version details before locking citations into a finished manuscript.
+
+## Validation register
+
+See [ANS-V01](validation/README.md) for checked records and two additional foundational primary papers.

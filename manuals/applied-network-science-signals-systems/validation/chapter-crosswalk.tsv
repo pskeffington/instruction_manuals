@@ -1,0 +1,4 @@
+claim_id	source_id	chapter	claim	anchor	printed_page	pdf_page	equation	status
+ANS-C001	ANS-S003	5	Rewiring regular networks provides models between regularity and randomness	Abstract				abstract_checked
+ANS-C002	ANS-S004	6	Growth and preferential attachment produce scaling in the studied model	Abstract				abstract_checked
+ANS-C003	ANS-S005	6	Modularity matrix eigenvectors support spectral community detection	Abstract				abstract_checked

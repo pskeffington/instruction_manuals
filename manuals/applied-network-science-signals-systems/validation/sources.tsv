@@ -1,0 +1,6 @@
+id	authors	year	title	type	doi	publisher_url	independent_url	status	chapters	anchor	limitations
+ANS-S001	National Research Council	2005	Network Science	consensus report	10.17226/11516	https://www.nationalacademies.org/publications/11516		publisher_checked	1,8	publication record	Historical sponsor context
+ANS-S002	Mark Newman	2018	Networks (2nd ed.)	textbook	10.1093/oso/9780198805090.001.0001	https://academic.oup.com/book/27884		publisher_checked	4,5,7	publication record	Full text pending
+ANS-S003	Duncan J. Watts; Steven H. Strogatz	1998	Collective dynamics of small-world networks	research letter	10.1038/30918	https://www.nature.com/articles/30918	https://pubmed.ncbi.nlm.nih.gov/9623998/	independently_crosschecked	5,6	abstract; 393:440–442	Cornell; model-specific
+ANS-S004	Albert-László Barabási; Réka Albert	1999	Emergence of Scaling in Random Networks	original research	10.1126/science.286.5439.509	https://doi.org/10.1126/science.286.5439.509	https://pubmed.ncbi.nlm.nih.gov/10521342/	independently_crosschecked	6,7	abstract; 286:509–512	Notre Dame; not universal
+ANS-S005	M. E. J. Newman	2006	Modularity and community structure in networks	original research	10.1073/pnas.0601602103	https://doi.org/10.1073/pnas.0601602103	https://pubmed.ncbi.nlm.nih.gov/16723398/	independently_crosschecked	6	abstract; 103:8577–8582	Michigan; not proof of universal superiority

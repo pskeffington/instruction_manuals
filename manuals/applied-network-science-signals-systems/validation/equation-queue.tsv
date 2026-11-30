@@ -1,0 +1,5 @@
+id	chapter	concept	candidate_source	classification	status
+ANS-E001	5	Clustering coefficient	ANS-S003	metric	queued
+ANS-E002	5	Characteristic path length	ANS-S003	metric	queued
+ANS-E003	6	Preferential attachment	ANS-S004	model rule	queued
+ANS-E004	6	Modularity and modularity matrix	ANS-S005	objective and matrix	queued

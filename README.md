@@ -6,10 +6,14 @@ This repository develops rigorous, source-led instruction manuals that connect t
 
 **Applied Network Science: Signals & Systems**
 
+Author: Paul Skeffington, with assistance from OpenAI.
+
 The first deliverable is a literature matrix and provisional book architecture. The matrix distinguishes foundational readings, methods references, operational collection literature, and SDR engineering documentation. It is a scoping bibliography, not yet a systematic review.
 
 - [Literature matrix](manuals/applied-network-science-signals-systems/literature-matrix.md)
 - [Book architecture](manuals/applied-network-science-signals-systems/book-architecture.md)
+
+- [Validation register](manuals/applied-network-science-signals-systems/validation/README.md)
 
 ## Editorial principles
 
