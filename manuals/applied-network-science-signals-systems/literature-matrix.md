@@ -1,8 +1,8 @@
 # Literature Matrix
 
-**Manual:** *Applied Network Science: Signals & Systems*  
+**Manual:** *Applied Network Science*  
 **Status:** Initial scoping matrix, 2026-11-30  
-**Purpose:** Build the intellectual foundations and chapter spine before drafting instructional prose.
+**Purpose:** Support the canonical air–ground avionics chapter architecture. Existing general network and signal literature is retained as foundational material, not the primary thematic spine.
 
 This is a curated starting matrix, not a systematic review. “Priority A” means the work should shape the core narrative; “B” means a key methods or context source; “C” means a technical reference to consult as the relevant chapter is written. Availability and current documentation should be rechecked at drafting.
 
@@ -102,3 +102,7 @@ This is a curated starting matrix, not a systematic review. “Priority A” mea
 ## Validation register
 
 See [ANS-V01](validation/README.md) for checked records and two additional foundational primary papers.
+
+## Aviation-first reading path
+
+Start with the [aviation source register](validation/aviation-sources.tsv), then select network and signal foundations for each chapter. See [canonical architecture](book-architecture.md) and [alignment pass](validation/ANS-V03.md). Standards, primary research and reproducible datasets take priority over generic surveys for aviation-specific claims.

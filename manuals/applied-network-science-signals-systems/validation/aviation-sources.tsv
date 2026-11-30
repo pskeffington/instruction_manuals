@@ -1,4 +1,4 @@
-id	authors	year	title	type	url	anchor	proposed_chapters	status	limitations
+id	authors	year	title	type	url	anchor	chapters	status	limitations
 ANS-AV001	FAA	2023	Ins and Outs	official service description	https://www.faa.gov/air_traffic/technology/equipadsb/capabilities/ins_outs	TIS-B; ADS-R; FIS-B	12,13	official_page_checked	US service-specific; not a global specification
 ANS-AV002	FAA		Data Communication Program (DataComm)	official program description	https://www.faa.gov/air_traffic/technology/DataComm	Program overview; technical documents	14	official_page_checked	Undated page; version pinning pending
 ANS-AV003	FAA	2017	AC 90-117 — Data Link Communications	advisory circular	https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.current/documentNumber/90-117	Document Information; Description	12,14	official_record_checked	Active per FAA record; PDF pinpoint pending

@@ -1,61 +1,51 @@
-# Applied Network Science: Signals & Systems
+# Applied Network Science
 
 **Author: Paul Skeffington, with assistance from OpenAI.**
 
-## Scope revision
+## Purpose
 
-The controlling thematic direction is [air–ground avionics networking](aviation-scope.md). The original architecture below is retained as a historical baseline until chapter mappings are reconciled.
+Teach applied network science through air-to-ground and ground-to-air collection and avionics networking. Connect physical signals, measured observations, relational representations and statistically defensible inference. Communications, navigation and surveillance (CNS) are distinct layers. Air-to-air and satellite links provide supporting context.
 
-## Working purpose
+## Audience
 
-Teach readers to reason from observable signals to defensible models of connected systems. The book joins network science, systems thinking, measurement, and software-defined radio (SDR), while making the limits and governance of collection explicit.
+Interdisciplinary readers with basic algebra and plot literacy. Introduce probability, logarithms, complex numbers, sampling and matrix notation before advanced derivations.
 
-## Intended reader and prerequisites
+## Canonical chapter architecture
 
-An interdisciplinary reader with basic algebra and comfort reading plots. The core path should be accessible without prior graph theory or RF engineering; optional mathematical notes can extend the treatment for advanced readers. Provide a short bridge on probability, logarithms/decibels, complex numbers, sampling, and matrix notation.
+### Part I — Aviation as a networked system
 
-## Provisional parts and chapters
+1. Aviation as a networked system
+2. Avionics and communications, navigation and surveillance (CNS)
+3. Observation, measurement and provenance
 
-### Part I — Seeing relations
+### Part II — Mathematics of aviation networks
 
-1. **What counts as a network?** Nodes, ties, boundaries, and the history of relational thought; graph theory and social network analysis as distinct traditions that later converge.
-2. **The system before the graph.** Stocks, flows, feedback, scale, time, and the danger of mistaking a diagram for a mechanism.
-3. **From observation to data.** Units, events, identities, missingness, measurement error, provenance, and the choices that construct a network.
+4. Directed, temporal and multilayer aviation graphs
+5. Network measures, uncertainty and missingness
+6. Network dynamics and distributed information
+7. Inference, model validation and limitations
 
-### Part II — The mathematics of structure and change
+### Part III — Air–ground collection and measurement
 
-4. **Representations and basic structure.** Directed, weighted, bipartite, temporal, and multilayer networks; adjacency matrices and edge lists.
-5. **Measures, null models, and uncertainty.** Degree, paths, centrality, clustering, assortativity, baselines, sampling, and sensitivity.
-6. **Communities, diffusion, and dynamics.** Community detection, contagion, information flow, robustness, and the difference between pattern and cause.
-7. **Inference and explanation.** Generative models, statistical tests, causal claims, prediction, validation, and model failure.
+8. Air–ground collection architecture
+9. Propagation, antennas and measurement uncertainty
+10. Data linkage, time alignment and relational schemas
+11. Aviation safety, privacy and lawful research
 
-### Part III — Collection as a measurement system
+### Part IV — Aviation signals, communications and SDR
 
-8. **The collection architecture.** Questions, sensors, sampling frames, coverage, tasking, transport, storage, processing, and audit trails.
-9. **Signals, metadata, and observability.** What a sensor can measure, calibration, detection thresholds, false alarms, non-detection, and uncertainty propagation.
-10. **From records to relational data.** Entity resolution, event construction, temporal alignment, linkage error, and how collection choices reshape graph topology.
-11. **Governance and the human stakes.** Authority, consent, minimization, security, retention, bias, accountability, and community harms.
+12. Air-to-ground surveillance: ADS-B, ADS-C and Mode S concepts
+13. Ground-to-air services: TIS-B, FIS-B and ADS-R
+14. Bidirectional data links: ACARS, CPDLC and VDL
+15. Distributed sensing, radar, GNSS and satellite links
+16. Receive-only SDR laboratory and recorded public datasets
 
-### Part IV — SDR as a case study in sensing
+### Part V — Integrated aviation network analysis
 
-12. **Radio as a signal.** Spectrum, antennas, modulation, bandwidth, noise, propagation, and lawful receive-only observation.
-13. **The SDR signal chain.** RF front end, ADC, I/Q samples, sample rate, filtering, FFT/spectrograms, demodulation, and GNU Radio flowgraphs.
-14. **Detection and classification.** Hypotheses, matched filtering, energy detection, thresholds, ROC curves, interference, and uncertainty.
-15. **Distributed sensing.** Multiple receivers, synchronization, localization limits, sensor networks, fusion, and provenance.
-16. **A reproducible observatory.** Design a small, passive, permission-aware sensing project; publish calibration, data dictionary, code, and limitations.
+17. Integrated aviation network models
+18. Case studies, coverage bias and failure analysis
+19. Reproducibility, engineering acceptance and field reference
 
-### Part V — Integration and practice
+## Chapter contract
 
-17. **Networked signals.** Connect time-stamped observations to dynamic, multilayer graphs without treating co-occurrence as proof of interaction.
-18. **Case studies and failure analysis.** Reconstruct decisions from sources, identify blind spots, and compare competing models.
-19. **Field manual.** Checklists, lab protocols, data schemas, review rubrics, and reproducible project templates.
-
-## Recurring chapter pattern
-
-Each chapter should include: (1) motivating question and short historical vignette; (2) core concept; (3) worked example; (4) reproducible exercise; (5) assumptions and failure modes; (6) ethics and governance note where relevant; (7) readings mapped to the literature matrix.
-
-## Scope decisions to revisit
-
-- Define whether “collection systems” means general scientific sensing, spectrum monitoring, intelligence collection, or a comparative treatment. The present architecture takes the comparative, sociotechnical route.
-- Keep operational examples public, lawful, and non-sensitive. No procedures for targeting private individuals or bypassing access controls.
-- Develop case studies only after a source review and explicit data provenance.
+Each chapter includes a motivating aviation question, source-linked theory, notation and assumptions, worked example, reproducible synthetic or authorized dataset exercise, uncertainty and failure modes, and readings. Distinguish communications direction from observation direction and inferred graph edges. No operational navigation reliance or transmissions into operational aviation systems. See [scope](aviation-scope.md) and [literature matrix](literature-matrix.md).

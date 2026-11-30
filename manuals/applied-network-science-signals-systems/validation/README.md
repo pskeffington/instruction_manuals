@@ -12,3 +12,7 @@ Baseline: 2c8baf16cdf2b6f61e36d3646507618bec07e552. Existing scoping matrix reta
 6. Integration: unique IDs, valid chapter links, no orphan references, Git evidence.
 
 Statuses: queued, publisher_checked, independently_crosschecked, pinpoint_checked, mathematics_checked, reproduced. Blank fields are unverified, not absent. Historical works are in scope. Next pass: reconcile remaining matrix rows; Shannon installments, Freeman, temporal and multilayer networks, ITU revisions, SDR version pinning. No claim of independent empirical replication.
+
+## Current scope
+
+[ANS-V03](ANS-V03.md) establishes the approved book title and chapter architecture. Both source registers are checked together by validate.py. Prior verification labels are historical assertions pending evidence audit; structural validation does not verify external sources.
