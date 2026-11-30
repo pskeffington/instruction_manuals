@@ -17,6 +17,7 @@ The book centers on air-to-ground and ground-to-air collection for applied avion
 
 - [Aviation scope](manuals/applied-network-science-signals-systems/aviation-scope.md)
 - [Aviation literature register](manuals/applied-network-science-signals-systems/validation/aviation-sources.tsv)
+- [Teaching crosswalk](manuals/applied-network-science-signals-systems/teaching-crosswalk.md)
 
 ## Editorial principles
 

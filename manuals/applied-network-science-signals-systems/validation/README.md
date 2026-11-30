@@ -16,3 +16,12 @@ Statuses: queued, publisher_checked, independently_crosschecked, pinpoint_checke
 ## Current scope
 
 [ANS-V03](ANS-V03.md) establishes the approved book title and chapter architecture. Both source registers are checked together by validate.py. Prior verification labels are historical assertions pending evidence audit; structural validation does not verify external sources.
+
+## Reading and teaching materials
+
+- [Teaching crosswalk](../teaching-crosswalk.md) maps all 19 chapters to learning outcomes, source anchors, and exercise directions.
+- [Aviation literature register](aviation-sources.tsv) separates regulatory, official service, peer-reviewed, and dataset documentation records.
+
+The crosswalk is a design aid. It does not upgrade a source's verification
+status; full-text pinpoints, current standards editions, and technical claims
+remain subject to the gates above.

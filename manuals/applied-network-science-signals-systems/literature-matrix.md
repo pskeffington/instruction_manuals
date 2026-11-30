@@ -106,3 +106,39 @@ See [ANS-V01](validation/README.md) for checked records and two additional found
 ## Aviation-first reading path
 
 Start with the [aviation source register](validation/aviation-sources.tsv), then select network and signal foundations for each chapter. See [canonical architecture](book-architecture.md) and [alignment pass](validation/ANS-V03.md). Standards, primary research and reproducible datasets take priority over generic surveys for aviation-specific claims.
+
+## Aviation foundations reading path
+
+Begin from system architecture and observation, not from a list of protocols.
+Read the OpenSky network paper as a documented example of distributed,
+volunteer-supported sensing; read current FAA material as U.S.-specific service
+and regulatory evidence; use peer-reviewed reception studies to interrogate
+coverage as a probability, not a footprint guarantee. Then connect these
+sources to temporal and multilayer network theory, signal detection, and
+measurement uncertainty.
+
+1. **Distributed collection:** Schäfer et al. 2014 (AV006) describes the
+   OpenSky ADS-B receiver network and its research purpose. It is an
+   architecture/history source, not evidence of current coverage.
+2. **Coverage as a measurement process:** Rahman, Ellerbroek, and Hoekstra
+   (AV004) model ADS-B reception probability using OpenSky data. The publisher
+   page gives a 2024 issue label and 2025 publication date. Inspect the full
+   model, data period, assumptions, and validation before teaching equations
+   or generalizing beyond the study.
+3. **System semantics:** FAA “Ins and Outs” (AV001), ADS-B FAQ (AV005), and
+   DataComm (AV002) describe U.S. services and programs. Pair them with
+   applicable regulations and standards; do not collapse service labels into
+   network edges.
+4. **Regulatory boundary:** current U.S. 14 CFR §§ 91.225–.227 (AV008–009)
+   establish specific operating and performance requirements. Cite the annual
+   edition used and keep these legal claims separate from global technical
+   descriptions.
+5. **Network interpretation:** use Schäfer et al. (AV006), Newman, Holme &
+   Saramäki, and Kivelä et al.
+   to represent directed communication, observation, time, and multiple
+   service layers without inferring causality from co-observation.
+6. **Signal interpretation:** use Kay, Oppenheim & Schafer, and JCGM to explain
+   sampling, detection, false alarms, missed detections, and uncertainty.
+
+The [teaching crosswalk](teaching-crosswalk.md) assigns these readings and
+exercise directions chapter by chapter.
