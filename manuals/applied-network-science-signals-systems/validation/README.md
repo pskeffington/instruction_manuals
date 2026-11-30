@@ -25,3 +25,6 @@ Statuses: queued, publisher_checked, independently_crosschecked, pinpoint_checke
 The crosswalk is a design aid. It does not upgrade a source's verification
 status; full-text pinpoints, current standards editions, and technical claims
 remain subject to the gates above.
+
+[ANS-V04](ANS-V04.md) records the aviation literature and teaching pass,
+including its evidence limits.

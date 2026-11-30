@@ -2,3 +2,11 @@ claim_id	source_id	chapter	claim	anchor	printed_page	pdf_page	equation	status
 ANS-C001	ANS-S003	5	Rewiring regular networks provides models between regularity and randomness	Abstract				abstract_checked
 ANS-C002	ANS-S004	6	Growth and preferential attachment produce scaling in the studied model	Abstract				abstract_checked
 ANS-C003	ANS-S005	6	Modularity matrix eigenvectors support spectral community detection	Abstract				abstract_checked
+ANS-C004	ANS-AV006	8	OpenSky is described as a participatory ADS-B receiver network using low-cost sensors operated by volunteers and forwarding observations over the Internet	Abstract; §§I, IV				full_text_checked	2014 architecture; not current network state
+ANS-C005	ANS-AV006	9	The 2014 OpenSky study reports its own period-specific footprint and traffic capture estimates	Abstract				full_text_checked	Do not generalize as current coverage or a universal detection rate
+ANS-C006	ANS-AV004	9	The reception-probability model uses ADS-B update-interval distributions and restricts its analysis to sensors with circular coverage	Abstract				full_text_checked	Study-specific method and assumptions
+ANS-C007	ANS-AV004	9	The authors report lower RMSE than the cited Chung model while noting unmodeled dependencies among explanatory proxies	Abstract				full_text_checked	Comparative result within this study; not a universal model ranking
+ANS-C008	ANS-AV008	12	U.S. 14 CFR § 91.225 specifies ADS-B Out equipage and use requirements for specified operations and airspace	§ 91.225				official_text_checked	U.S. law; annual edition and exceptions apply
+ANS-C009	ANS-AV009	12	U.S. 14 CFR § 91.227 specifies ADS-B Out equipment performance requirements	§ 91.227				official_text_checked	U.S. law; distinguish incorporated technical standards and applicable amendments
+ANS-C010	ANS-AV010	3	The OpenSky API documents state-vector data and its citation and terms-of-use requirements	Citation and Terms of Use; State Vectors				official_documentation_checked	Schema, access, and terms can change
+ANS-C011	ANS-AV010	16	The OpenSky API documents state-vector data and its citation and terms-of-use requirements	Citation and Terms of Use; State Vectors				official_documentation_checked	Schema, access, and terms can change
